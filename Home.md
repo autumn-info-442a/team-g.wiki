@@ -1,1 +1,1 @@
-Welcome to the team-g wiki!
+Welcome to the Team Gerbils wiki!
